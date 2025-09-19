@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "name": "Steven",
+    "score": 450,
+    "duration": 45
+  },
+  {
+    "id": 2,
+    "name": "Emanuel",
+    "score": 550,
+    "duration": 38
+  },
+  {
+    "id": 3,
+    "name": "Evans",
+    "score": 350,
+    "duration": 52
+  },
+  {
+    "id": 4,
+    "name": "Stella",
+    "score": 250,
+    "duration": 41
+  },
+  {
+    "id": 5,
+    "name": "David",
+    "score": 150,
+    "duration": 35
+  }
+]
